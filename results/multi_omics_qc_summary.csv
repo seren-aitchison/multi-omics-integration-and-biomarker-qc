@@ -1,0 +1,3 @@
+layer,n_samples,n_features,missing_pct,mean_abs_batch_shift
+Transcriptomics (RNA),160,120,3,0.35
+Proteomics / Metabolomics (PROT),160,80,3,0.25
