@@ -1,5 +1,7 @@
 # Multi-Omics Integration & Biomarker QC in R
 
+[![Reproduce pipeline](https://github.com/seren-aitchison/multi-omics-integration-and-biomarker-qc/actions/workflows/reproduce.yml/badge.svg)](https://github.com/seren-aitchison/multi-omics-integration-and-biomarker-qc/actions/workflows/reproduce.yml)
+
 Reproducible R pipeline for **paired multi-layer omics QC**, **cross-layer correlation profiling**, **single-layer vs. concatenated cross-validated prediction**, and **bootstrap feature selection stability** across transcriptomic (`RNA`) and proteomic/metabolomic (`PROT`) layers.
 
 ## Scientific Focus & Key Takeaways
